@@ -1,16 +1,27 @@
-## Hi there 👋
+# Sup, I'm WaveRodriguez 🪐
 
-<!--
-**WaveRodriguez/WaveRodriguez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer · Currently learning Python
 
-Here are some ideas to get you started:
+> Morning, I'm a network engineer. Python, Go & Rust tinkerer. 🔥 ⌨️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Kotlin & Android, SQL, JavaScript, Ruby, Rust
+
+### A few things about me
+
+- 🔭 Currently building a home lab setup
+- 🗣️ Speaks Hebrew, Romanian & a bit of Czech
+
+### Languages
+
+- Native Swedish, learning Thai
+
+### Off-screen
+
+- Big on puzzles
+- A firm believer in good documentation
+
+_Thanks for reading — feel free to look around._
+
+---
+
+_Make it work, make it right, make it fast. — Kent Beck_
